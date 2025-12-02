@@ -1,0 +1,6 @@
+ <div className="text-1">
+        <text>Welcome to Inazuma Battle</text>
+        <div className="text2">
+ <h2>Join the battle, win prizes, and become a champion</h2>
+       
+      </div>
