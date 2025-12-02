@@ -4,3 +4,11 @@
  <h2>Join the battle, win prizes, and become a champion</h2>
        
       </div>
+
+      .text-container {
+  position: absolute;
+    bottom: 450px;
+  height: 150px;
+  width: 1080px;
+  background: #cf212100;
+}
