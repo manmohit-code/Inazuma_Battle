@@ -1,0 +1,46 @@
+.pay-container {
+  width: 450px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #121212;
+  color: white;
+  border: 1px solid #4caf50;
+  border-radius: 12px;
+  box-shadow: 0 0 18px rgba(76, 175, 80, 0.35);
+  font-family: Poppins, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #4caf50;
+}
+
+.team-summary {
+  background: #1b1b1b;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  margin-bottom: 20px;
+}
+
+.team-summary p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  background: #4caf50;
+  border: none;
+  border-radius: 8px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: #66bb6a;
+}

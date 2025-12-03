@@ -12,3 +12,12 @@
   width: 1080px;
   background: #cf212100;
 }
+
+.login-container {
+  height: 0vh;
+  display: flex;
+  /*display: flex;*/
+  justify-content: fixed center;
+  align-items: center;
+  background: #cf2121f6;
+}

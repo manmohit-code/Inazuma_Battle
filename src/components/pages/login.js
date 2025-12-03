@@ -12,14 +12,17 @@ export default function Login() {
     e.preventDefault();
 
     if (email === "" || password === "") {
-      setError("Please fill all fields.");
+      setError ("Please Fill All Fields going to Register page for testing");
+     //window.location.href = "../registration";
+      //setError("Please fill all fields.");
+      //setError("/registration");
       return;
     }
 
     if (email === "admin@gmail.com" && password === "1234") {
       setError("Login Successful!");
     } else {
-      setError("Invalid email or password.");
+      /*setError("Invalid email or password.");*/
     }
   };
 
